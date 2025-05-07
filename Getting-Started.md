@@ -1,4 +1,4 @@
-### Getting started.
+### Step-by-Step.
 
 Run the application.
 
@@ -18,17 +18,19 @@ Ensure you have the correct session selected.
 
 ![image](https://github.com/user-attachments/assets/c2dc0a02-2c06-4282-84fa-7ab0b675ad36)
 
-**IMPORTANT:** export a TimeDrops 'meet' program.     
+**IMPORTANT:** export a TimeDrops 'meet program'. The program you create is based on the current loaded session. The file that is created, 'meet_program.json', is used to initialize the TimeDrops timing system. As instructed by the TimeDrops manual, this file is written to the designated 'meets' folder. 
     
->`MENU: SCM >> Export TimeDops Meet Program.`
+>`MENU: SCM >> Export >> Export TimeDrops Meet Program...`
 
-It is a this point you wait for TimeDops 'results' files to drop into the designated folder.
+Next step, wait for a TimeDops 'results' files to drop into the designated 'meets' folder.
 
-** Other notes. 
+### Other notes. 
+
+If the session changes, IE. a new event has been added to the program, **refresh** the session and export an updated 'meets program'. 
 
 Don't trust the 'Watch Directory' - perform a manual scan of the 'meets' folder. It's non-destructive and ensures everything is up-to-date. 
 
-As SCM-TimeDrops can handle multi-session held in the 'meet's folder, use the tree-view navigation tool to quickly locate the correct session and it events, heats, etc.
+SCM-TimeDrops can handle multiply sessions held in the 'meet's folder, use the tree-view navigation tool to quickly locate the correct session and it events, heats, etc.
 
 ![image](https://github.com/user-attachments/assets/508867bf-9bd7-4e32-87ff-ec1642829ca4)
 
