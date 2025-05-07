@@ -1,10 +1,10 @@
 ## Step-by-Step.
 
-### 1. Launch the application
+### 1. Launching the application
 
 Upon starting SCM_TimeDrops, the **Directory Watcher** immediately begins monitoring for TimeDrops 'result' files entering the 'meets' folder.
 
-### 2. Get connected.
+### 2. Getting connected.
 
 ![image](https://github.com/user-attachments/assets/0995b71a-ce2d-45a2-ab7e-f39cc0fd8f0c)   
 
