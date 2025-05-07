@@ -34,7 +34,7 @@ As per the TimeDrops manual, this file will be written to the designated 'meets'
     
 Once the meet program is set up, SCM-TimeDrops will detect incoming TimeDrops result files within the meets folder.
 
-### Additional Notes. 
+## Additional Notes. 
 
 - If the session changes — such as a new event being added — you must **refresh** the session and **export** an updated meet program.
 - **Manual Folder Scan:** The Directory Watcher does all the heavy lifting, but manually scanning the meets folder ensures files are up to date. This process is non-destructive and helps verify correctness.
