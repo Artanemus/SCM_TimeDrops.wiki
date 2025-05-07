@@ -1,36 +1,45 @@
-### Step-by-Step.
+## Step-by-Step.
 
-Run the application.
+### 1. Launch the application
 
-Immediately the 'Directory Watcher' is started. Looking for TimeDrops' 'result' files to enter the designated folder.
+Upon starting SCM_TimeDrops, the **Directory Watcher** immediately begins monitoring for TimeDrops 'result' files entering the 'meets' folder.
+
+### 2. Get connected.
 
 ![image](https://github.com/user-attachments/assets/0995b71a-ce2d-45a2-ab7e-f39cc0fd8f0c)   
 
-If this option isn't enabled then connect to the SwimClubMeet's database server via the menu item ...  
+If this feature is not enabled, manually connect to the SwimClubMeet database server using: 
     
 >`MENU: SCM >> Connect to SCM database...`   
 
 ![image](https://github.com/user-attachments/assets/7750d651-8d8b-4b1e-896b-74e49fab315a)
 
-Ensure you have the correct session selected. 
+### 3. Selecting the correct session.
+
+Ensure you have the correct session loaded. 
        
 >`MENU: SCM >> Select SCM Session...`
 
 ![image](https://github.com/user-attachments/assets/c2dc0a02-2c06-4282-84fa-7ab0b675ad36)
 
-**IMPORTANT:** export a TimeDrops 'meet program'. The program you create is based on the current loaded session. The file that is created, 'meet_program.json', is used to initialize the TimeDrops timing system. As instructed by the TimeDrops manual, this file is written to the designated 'meets' folder. 
-    
+### 4. Exporting a TimeDrops Meet Program
+
+Before proceeding, export a TimeDrops meet program. The exported program is based on the currently loaded session and generates the meet_program.json file - essential for initializing the TimeDrops timing system.
+
 >`MENU: SCM >> Export >> Export TimeDrops Meet Program...`
 
-Next step, wait for a TimeDops 'results' files to drop into the designated 'meets' folder.
+As per the TimeDrops manual, this file will be written to the designated 'meets' folder.
 
-### Other notes. 
+### 5. Waiting for TimeDrops Result Files
+    
+Once the meet program is set up, SCM-TimeDrops will detect incoming TimeDrops result files within the meets folder.
 
-If the session changes, IE. a new event has been added to the program, **refresh** the session and export an updated 'meets program'. 
+### Additional Notes. 
 
-Don't trust the 'Watch Directory' - perform a manual scan of the 'meets' folder. It's non-destructive and ensures everything is up-to-date. 
+- If the session changes — such as a new event being added — you must **refresh** the session and **export** an updated meet program.
+- **Manual Folder Scan:** The Directory Watcher does all the heavy lifting, but manually scanning the meets folder ensures files are up to date. This process is non-destructive and helps verify correctness.
+- **Handling Multiple Sessions:** SCM-TimeDrops can manage multiple meet programs stored in the meets folder. Use the **tree-view navigation tool** to quickly locate the correct session, events, heats, and results.
 
-SCM-TimeDrops can handle multiply sessions held in the 'meet's folder, use the tree-view navigation tool to quickly locate the correct session and it events, heats, etc.
 
 ![image](https://github.com/user-attachments/assets/508867bf-9bd7-4e32-87ff-ec1642829ca4)
 
