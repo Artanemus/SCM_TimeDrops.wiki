@@ -24,11 +24,13 @@ Ensure you have the correct session loaded.
 
 ### 4. Exporting a TimeDrops Meet Program
 
-Before proceeding, export a TimeDrops meet program. The exported program is based on the currently loaded session and generates the meet_program.json file - essential for initializing the TimeDrops timing system.
+Export a TimeDrops meet program. 
 
 >`MENU: SCM >> Export >> Export TimeDrops Meet Program...`
 
-As per the TimeDrops manual, this file will be written to the designated 'meets' folder.
+The file exported, named meet_program.json, is based on the currently loaded session. The folder used to save the file is assigned in the options menu. (Default folder is c:\TimeDrops\Meets.)
+
+This file is essential for initializing the TimeDrops timing system. See your TimeDrops manual to find out how to import this file.
 
 ### 5. Waiting for TimeDrops Result Files
     
@@ -36,10 +38,9 @@ Once the meet program is set up, SCM-TimeDrops will detect incoming TimeDrops re
 
 ## Additional Notes. 
 
-- If the session changes — such as a new event being added — you must **refresh** the session and **export** an updated meet program.
+- If the session changes, such as a new event being added, **refresh** the session and **export** another 'updated' meet program.
 - **Manual Folder Scan:** The Directory Watcher does all the heavy lifting, but manually scanning the meets folder ensures files are up to date. This process is non-destructive and helps verify correctness.
 - **Handling Multiple Sessions:** SCM-TimeDrops can manage multiple meet programs stored in the meets folder. Use the **tree-view navigation tool** to quickly locate the correct session, events, heats, and results.
-
 
 ![image](https://github.com/user-attachments/assets/508867bf-9bd7-4e32-87ff-ec1642829ca4)
 
