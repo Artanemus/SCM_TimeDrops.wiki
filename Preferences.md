@@ -81,5 +81,7 @@ Choose this option and manually enter a specific date using the 'Date and Time P
 ***
 
 # Actions
-![image](https://github.com/user-attachments/assets/1f1c744b-f73e-452f-9231-9b14c0eaf410)
+
+![image](https://github.com/user-attachments/assets/11f1cc79-cc33-4a0f-9bd2-da22e3bebfb9)
+
 
