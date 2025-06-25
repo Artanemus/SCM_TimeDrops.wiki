@@ -1,12 +1,13 @@
-# Settings
+# Preferences
 
 ![image](https://github.com/user-attachments/assets/b6c61a69-69a9-42fa-93a9-7147023b8f6f) 
 
+Preferences are located in the menu bar under the category **edit**.
+
 ## padTime vs Split-Time;
 
-  Checking this box will use TimeDrops' 'padTime' instead
-  of SwimClubMeet's calculated split time.' +
-                 '
+  Checking this box will add the additional option of using TimeDrops' 'padTime'.
+
   SwimClubMeet calculates split times by searching all 10
   stored splits for each lane, identifying the maximum split time.
   SCM assumes split times are cumulative, and that the maximum
@@ -20,61 +21,56 @@
 
 ## finalTime vs AutoCalc
 
-  Checking this box results in TimeDrops' 'finalTime',
-  being used as the lane's race-time instead of SwimClubMeet's
-  auto-calculated race-time.
+  Checking this box will add the additional option of using TimeDrops' 'finalTime'.
 
-  Rules for 'Auto-Calc' are shown below in the info hint.
+  Rules for 'Auto-Calc' are shown below.
   Rules for 'finalTime' are undocumented.
 
-## Methods used by Auto-Calculate.
+## Methods used by Auto-Calculate
 
-  SwimClubMeet offers two methods for auto-calculated race-time.
+SwimClubMeet offers two methods for auto-calculated race-time.
 
-  > ### METHOD 1 - Standard Practice:
-  - If there is one watch per lane, that time will also be
-      placed in 'raceTime'.
-  - If there are two watches for a given lane, the average
-      will be computed and placed in 'race-time'.
-  - If there are three watch times for a given lane,
-      the middle time will be placed in 'race-time'.
+> METHOD 1 - Standard Practice
 
-  > ### METHOD 2 - Enhanced:
-  The average is always used for two or three watch times.
-  Deviation between three watch times is always checked, and
-  SwimClubMeet may conclude that all watch times should be dropped.
+- If there is only one watch per lane (a single time-keeper), the swimmer's race-time will be placed in the lane's 'RaceTime' cell.
+- If there are two watches for a given lane, the average will be computed and placed in 'RaceTime'.
+- If there are three watch times for a given lane, the middle time will be placed in 'RaceTime'.
 
-  > ### NOTES:
-  If the difference between the two watch times exceeds the
-  'Accepted Deviation', the average result time will NOT be computed,
-  and warning icons will appear for both watch times in this lane.
-  The 'race-time' value will be empty.
+> METHOD 2 - Enhanced
+  
+  The average is always used for two or three watch times. Deviation between watch times is always checked. SwimClubMeet may conclude that all watch times should be dropped.
 
-  If you wish to use the watch times, then switch to manual mode and
-  make your selection.
+> Other notes:
 
-## Calculating a Swimmer''s Age in SwimClubMeet
- 
-  The swimmer's age is a critical factor used to calculate predicted
-  race times. However, the exact age can vary based on competition
-  rules. These rules may specify:
-  - The swimmer's age at the start of the swimming season.
-  - The swimmer's age on the date of a specific swimming session.
-  - A designated date, commonly used for club championships,
-    especially when events span multiple club nights.
+If the difference between two watch times exceeds the 'Accepted Deviation', the average result time will NOT be computed, and a warning icons will appear for both watch times in the lane. The 'race-time' value will be empty.
 
-  There are two methods available in SwimClubMeet for determining
+If you wish to pick the watch-times to use, then switch to **manual** mode and
+make your selection.
+
+### Calculating a Swimmer''s Age in SwimClubMeet
+
+The swimmer's age is a critical factor used to calculate predicted
+race times. However, the exact age can vary based on competition
+rules. These rules may specify:
+
+- The swimmer's age at the start of the swimming season.
+- The swimmer's age on the date of a specific swimming session.
+- A designated date, commonly used for club championships, especially when events span multiple club nights.
+
+There are two methods available in SwimClubMeet for determining
   a swimmer's age:
 
-  ### Method 1: SwimClubMeet Option**
-  This method is configured in the application's core options menu,
-  with two choices:
-  - Age at the start of the swimming season.
-  - Age on the date of the swimming session.
+> Method 1: **SwimClubMeet Option**
 
-  ### Method 2: Seed Date**
-  Choose this option and manually enter a specific date using
-  the 'Date and Time Picker'.
+This method is configured in the application's core options menu,
+with two choices:
+
+- Age at the start of the swimming season.
+- Age on the date of the swimming session.
+
+>Method 2: **Seed Date**
+
+Choose this option and manually enter a specific date using the 'Date and Time Picker'.
 
 ***
 
