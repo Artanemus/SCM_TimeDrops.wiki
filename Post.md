@@ -1,6 +1,4 @@
-# Post
-
-### Outline
+## Overview
 
 The TimeDrops System sends **'Results'** files to the **'Meets'** folder.
 These files contain the Watch Times for each heat.
