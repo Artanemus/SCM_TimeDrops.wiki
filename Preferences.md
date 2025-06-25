@@ -76,7 +76,19 @@ Choose this option and manually enter a specific date using the 'Date and Time P
 
 # File Paths
 
-![image](https://github.com/user-attachments/assets/c417ffb3-7c18-49de-a0b0-1d75a18bbde3)  
+![image](https://github.com/user-attachments/assets/c417ffb3-7c18-49de-a0b0-1d75a18bbde3) 
+
+> Notes on folders
+
+The default root folder used TimeDrops System is your %%RootDrive%%\TimeDrops.
+
+The default folder used by the TimeDrops System to store 'Results' and read 'Meet Programs' is sub-folder **'\Meets'**.
+
+Additional features in SCM_TimeDrops use other folders.
+
+- The SCM_TimeDrops project files are stored in the **'\AppData** sub-folder.
+
+- When processing a **session** and converting it's heats into TimeDrops **'Results'** files, the sub-folder **'\ReContstruct'** is used.
 
 ***
 
@@ -84,4 +96,15 @@ Choose this option and manually enter a specific date using the 'Date and Time P
 
 ![image](https://github.com/user-attachments/assets/11f1cc79-cc33-4a0f-9bd2-da22e3bebfb9)
 
+When 'Prompt to connect to the SwimClubMeet ...' is checked...
 
+- immediately after application startup you are prompted to connect to the MS SQLEXPRESS database server.
+- if connection is successful, the SwimClubMeet grid is populated with heats from the most recent swimming session. If not connected, this grid is empty.
+
+When 'Do an auto-scan of ...' is checked...
+
+- immediately after application startup a 're-scan of the **'Meets'** folder' is performed.
+- if the **'Meets'** folder existed and there are **'Results'** files, The TimeDrop's grid is populated with the first available heat.
+- Else if this option isn't enabled, the grid is empty and **'Results'** will only appear on the next instance a **'Result'** is pushed to the folder by the TimeDrops System.
+
+> Note: The **'Watch Folder'** function is always set to run at application start.
