@@ -1,33 +1,32 @@
-## Information on connecting to your MS SQLEXPRESS database server.
+## Connect to database server.
 
-This application uses the FirDAC component library to connect with the MS SQLEXPRESS database.
-
-Connecting to the Database over IP
+### Connecting over IP
 
 To connect to the SQL Server over IP, several important steps must be completed:
 
-    Firewall Settings:
-    Ensure the computer making the connection has the necessary SQL Server ports open. The computer hosting the database server must also allow inbound traffic on these ports.
+1. Firewall Settings:
+Ensure the computer making the connection has the necessary SQL Server ports open. The computer hosting the database server must also allow inbound traffic on these ports.
 
-    Router Port Forwarding:
-    The hub/router must be configured with port forwarding rules to direct traffic to the computer running SQL Server.
+2. Router Port Forwarding:
+The hub/router must be configured with port forwarding rules to direct traffic to the computer running SQL Server.
 
-    Enable IP Connections in SQL Server Express:
-    By default, SQL Server Express (SQLEXPRESS) does not enable IP-based connections. Use the SQL Server Configuration Manager to enable TCP/IP support for the instance.
+3. Enable IP Connections in SQL Server Express:
+By default, SQL Server Express (SQLEXPRESS) does not enable IP-based connections. Use the SQL Server Configuration Manager to enable TCP/IP support for the instance.
 
-    Authentication Setup:
+4. Authentication Setup:
 
-        If using SQL logins (username/password), these must be configured in the database server.
+If using SQL logins (username/password), these must be configured in the database server.
 
-        If using Windows Domain authentication, the sqlcmd utility supports domain-based logins via the command line.
+If using Windows Domain authentication, the sqlcmd utility supports domain-based logins via the command line.
 
 Setting up SQL Server access over IP can involve several moving parts. It’s often seen as part of the "black arts" of IT—don’t hesitate to ask someone in your club with IT experience for assistance.
 
-To connect over IP not only must the computer connecting have the required SQL ports open but also the Hub must have port forwarding setup and enabled. Also the computer running the DB server must have specific ports enabled for IO. Importantly, by default IP isn't enabled in SQLEXPRESS. The SQLEXPRESS configuration utility must be used to enable service over IP. If user name and password is being used then this must be setup in SQLEXPRESS. (there is a sqlcmd - command line option - to use Domain logins for authentication.) There a lot of stuff to do. IT is often considered the black arts of computer science. Most clubs have someone with some IT experience. Reach out to them for help.
 
-### FireDAC configuration file.
+### FireDAC configuration file
 
-The FireDAC components used to interact with the SwimClubMeet database tables uses a special file named FDConnectionDef.ini.
+This application uses the FirDAC component library to connect with the MS SQLEXPRESS database.
+
+The FireDAC components uses a special initialization file named FDConnectionDef.ini.
 
 When FireDAC connects it uses this file to initialize and formalize the connection. For security reasons this file is placed in the USERS appdata folder. If other users login to the same computer (under a different name) and are using SCM_TimeDrops, this file MUST exist in their appdata folder, else the connection cannot be made.
 
